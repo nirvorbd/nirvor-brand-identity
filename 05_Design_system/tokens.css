@@ -1,0 +1,47 @@
+@font-face{font-family:"Inter";src:url("fonts/Inter_400Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Inter";src:url("fonts/Inter_700Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+@font-face{font-family:"Noto Sans Bengali";src:url("fonts/NotoSansBengali-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Noto Sans Bengali";src:url("fonts/NotoSansBengali-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+:root {
+  --nv-green: #235451;
+  --nv-orange: #EC5D3D;
+  --nv-paper: #FDFBEF;
+  --nv-ink: #1D3837;
+  --nv-muted: #466461;
+  --nv-line: #BECFC4;
+  --nv-mist: #E7EEE5;
+  --nv-error: #902F28;
+  --nv-pending: #704000;
+  --nv-space-4: 0.25rem;
+  --nv-space-8: 0.5rem;
+  --nv-space-12: 0.75rem;
+  --nv-space-16: 1.0rem;
+  --nv-space-24: 1.5rem;
+  --nv-space-32: 2.0rem;
+  --nv-space-48: 3.0rem;
+  --nv-space-64: 4.0rem;
+  --nv-radius-control: 8px;
+  --nv-radius-panel: 12px;
+  --nv-radius-status: 999px;
+  --nv-max: 1200px; --nv-edge:16px; --nv-gap:16px; --nv-cols:4; --nv-shadow:none;
+}
+:root:lang(en) {
+  --nv-display: 700 3.0rem/3.5rem "Inter", "Inter", "Noto Sans Bengali", sans-serif;
+  --nv-h1: 700 2.25rem/2.75rem "Inter", "Inter", "Noto Sans Bengali", sans-serif;
+  --nv-h2: 700 1.625rem/2.125rem "Inter", "Inter", "Noto Sans Bengali", sans-serif;
+  --nv-h3: 700 1.25rem/1.75rem "Inter", "Inter", "Noto Sans Bengali", sans-serif;
+  --nv-body: 400 1.0rem/1.5rem "Inter", "Inter", "Noto Sans Bengali", sans-serif;
+  --nv-label: 700 0.875rem/1.25rem "Inter", "Inter", "Noto Sans Bengali", sans-serif;
+  --nv-caption: 400 0.8125rem/1.25rem "Inter", "Inter", "Noto Sans Bengali", sans-serif;
+  --nv-displayCompact: 700 2.0rem/2.5rem "Inter", "Inter", "Noto Sans Bengali", sans-serif;
+}
+:root:lang(bn) {
+  --nv-display: 700 2.75rem/4.0rem "Noto Sans Bengali", "Inter", "Noto Sans Bengali", sans-serif;
+  --nv-h1: 700 2.125rem/3.125rem "Noto Sans Bengali", "Inter", "Noto Sans Bengali", sans-serif;
+  --nv-h2: 700 1.625rem/2.5rem "Noto Sans Bengali", "Inter", "Noto Sans Bengali", sans-serif;
+  --nv-h3: 700 1.25rem/2.0rem "Noto Sans Bengali", "Inter", "Noto Sans Bengali", sans-serif;
+  --nv-body: 400 1.0625rem/1.75rem "Noto Sans Bengali", "Inter", "Noto Sans Bengali", sans-serif;
+  --nv-label: 700 0.9375rem/1.5rem "Noto Sans Bengali", "Inter", "Noto Sans Bengali", sans-serif;
+  --nv-caption: 400 0.875rem/1.375rem "Noto Sans Bengali", "Inter", "Noto Sans Bengali", sans-serif;
+  --nv-displayCompact: 700 1.875rem/2.875rem "Noto Sans Bengali", "Inter", "Noto Sans Bengali", sans-serif;
+}

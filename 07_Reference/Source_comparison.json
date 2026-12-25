@@ -1,0 +1,65 @@
+[
+  {
+    "source": "Asset 17.svg",
+    "master": "NIRVOR_17_Rounded_Offwhite-on-Green_v1.0.svg",
+    "viewBox": "0 0 1080 1080",
+    "verified_change": "fill values only",
+    "original_sha256": "f4a5142e37b28367ffef02b4fb8a7b32ec2943e0086b48859341cc4457061c82"
+  },
+  {
+    "source": "Asset 18.svg",
+    "master": "NIRVOR_18_Rounded_Offwhite-on-Orange_v1.0.svg",
+    "viewBox": "0 0 1080 1080",
+    "verified_change": "fill values only",
+    "original_sha256": "9bd427ced4aa72c99da1af5f850280b6bb81e015005cda60a6e9abb2fb763fa4"
+  },
+  {
+    "source": "Asset 19.svg",
+    "master": "NIRVOR_19_Rounded_Orange-on-Offwhite_v1.0.svg",
+    "viewBox": "0 0 1080 1080",
+    "verified_change": "fill values only",
+    "original_sha256": "d145a50183156e4af6574662033327e644d2ba57e1b6fb612cc5543bce96a354"
+  },
+  {
+    "source": "Asset 20.svg",
+    "master": "NIRVOR_20_Horizontal_Green_v1.0.svg",
+    "viewBox": "0 0 851.4 294.52",
+    "verified_change": "fill values only",
+    "original_sha256": "5b9b39a717af68354acde750352d746fec9e8e228a63aeee54edd26cce678d05"
+  },
+  {
+    "source": "Asset 21.svg",
+    "master": "NIRVOR_21_Horizontal_Orange_v1.0.svg",
+    "viewBox": "0 0 851.4 294.52",
+    "verified_change": "fill values only",
+    "original_sha256": "0bbe4b74fff2d7c9f3114e6021463073c422f3e4413b1023bc3031bfa9e84a59"
+  },
+  {
+    "source": "Asset 22.svg",
+    "master": "NIRVOR_22_Horizontal_Offwhite_v1.0.svg",
+    "viewBox": "0 0 851.4 294.52",
+    "verified_change": "fill values only",
+    "original_sha256": "aea8bfa9113e57c3b3b5e5600b933b4592a3ddea183823ecf4aee5e04abee609"
+  },
+  {
+    "source": "Asset 23.svg",
+    "master": "NIRVOR_23_Square_Offwhite-on-Green_v1.0.svg",
+    "viewBox": "0 0 1080 1080",
+    "verified_change": "fill values only",
+    "original_sha256": "2b7f9ca7407d83318f8e8c388e1a1bbb6ab52095aa3475807312f10aa699b927"
+  },
+  {
+    "source": "Asset 24.svg",
+    "master": "NIRVOR_24_Square_Offwhite-on-Orange_v1.0.svg",
+    "viewBox": "0 0 1080 1080",
+    "verified_change": "fill values only",
+    "original_sha256": "b6f96a834f48525aab6b13407e0f08ad339aca4ae928c6cda5acd6f015641f58"
+  },
+  {
+    "source": "Asset 25.svg",
+    "master": "NIRVOR_25_Square_Orange-on-Offwhite_v1.0.svg",
+    "viewBox": "0 0 1080 1080",
+    "verified_change": "fill values only",
+    "original_sha256": "73307ff032f3f2b06a0d873618ad7fe4508566faec1d69b914ea4edffa243cd8"
+  }
+]
