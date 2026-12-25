@@ -1,12 +1,12 @@
-# NIRVOR — Brand Identity (`Phase 02 · v1.0`)
+# NIRVOR — Brand Identity (`Phase 02 · v1.0 + Approved Brand System Docs`)
 
-**Release:** Phase 02 / Core Visual Identity / v1.0  
-**Date:** 26 December 2026  
-**Status:** Founder review  
+**Release:** Phase 02 / Core Visual Identity / v1.0 + Complete Brand Governance Docs
+**Date:** 26 December 2026
+**Status:** Founder-delegated Phase 02 review & brand documentation completed (`2026-12-26`); physical print & native-device acceptance remain separate gates
 **Official Tagline & Descriptor:** আপনার বিশ্বস্ত Service Partner. · HOME & COMMERCIAL SERVICES
 
-> Start with [`00_Guidelines/NIRVOR_Phase_02_Core_Visual_Identity_v1.0.pdf`](00_Guidelines/NIRVOR_Phase_02_Core_Visual_Identity_v1.0.pdf). The editable `.docx` version contains editable text and tables with fixed visual proofs; install the bundled `Inter` and `Noto Sans Bengali` fonts from [`05_Design_system/fonts/`](05_Design_system/fonts/) if they are missing on your system.  
-> The original release notes in [`README.txt`](README.txt) and all checksummed kit assets remain unmodified and match [`07_Reference/Asset_register.csv`](07_Reference/Asset_register.csv).
+> Start with [`docs/00_BRAND_SYSTEM_DECISIONS_AND_APPROVALS.md`](docs/00_BRAND_SYSTEM_DECISIONS_AND_APPROVALS.md) and [`00_Guidelines/NIRVOR_Phase_02_Core_Visual_Identity_v1.0.pdf`](00_Guidelines/NIRVOR_Phase_02_Core_Visual_Identity_v1.0.pdf). The editable `.docx` version contains editable text and tables with fixed visual proofs; install the bundled `Inter` and `Noto Sans Bengali` fonts from [`05_Design_system/fonts/`](05_Design_system/fonts/) if they are missing on your system.
+> The original release notes in [`README.txt`](README.txt) and all 102 checksummed kit assets remain unmodified and match [`07_Reference/Asset_register.csv`](07_Reference/Asset_register.csv).
 
 ---
 
@@ -14,12 +14,13 @@
 
 | Path | Purpose | Status |
 | --- | --- | --- |
-| [`00_Guidelines/`](00_Guidelines/) | Core visual identity guidelines & component reference (`.pdf`, `.docx`) | Founder review |
+| [`docs/`](docs/) | Complete Brand Strategy, Voice & Tone, Messaging, `bn-BD`/`en` Standards, Social, Marketing, Photography, Applications, Governance & Implementation Checklist | Approved (`2026-12-26`) |
+| [`00_Guidelines/`](00_Guidelines/) | Core visual identity guidelines & component reference (`.pdf`, `.docx`) | Reviewed & dispositioned in `docs/00` |
 | [`01_Logos/`](01_Logos/) | Approved Phase 01 marks (`SVG/`, `PDF_RGB/`, `PNG/`) with Phase 02 approved fill-only colours | Approved roles & fill-only copies |
-| [`02_Digital/`](02_Digital/) | Digital identifiers (`NIRVOR_Rounded_*.png`, `NIRVOR_Square_*.png`, `favicon.ico`) | Review platform crop |
-| [`03_Icons/`](03_Icons/) | 16 editable `24×24` line icons (`1.75`-unit stroke, transparent background) | Proposed icons (pending approval) |
-| [`04_Graphics/`](04_Graphics/) | 4 supporting layout accents (`field-pattern.svg`, `photo-frame.svg`, `section-marker.svg`, `step-rail.svg`) | Proposed graphics (pending approval) |
-| [`05_Design_system/`](05_Design_system/) | Bilingual (`bn-BD` / `en`) local HTML/CSS/JS specimen, `tokens.json`, `tokens.css`, `components.css`, and OFL 1.1 fonts | Proposed implementation |
+| [`02_Digital/`](02_Digital/) | Digital identifiers (`NIRVOR_Rounded_*.png`, `NIRVOR_Square_*.png`, `favicon.ico`) | Approved for Web/PWA (use Square for host-masked icons) |
+| [`03_Icons/`](03_Icons/) | 16 editable `24×24` line icons (`1.75`-unit stroke, transparent background) | Approved (`2026-12-26`) |
+| [`04_Graphics/`](04_Graphics/) | 4 supporting layout accents (`field-pattern.svg`, `photo-frame.svg`, `section-marker.svg`, `step-rail.svg`) | Approved (`2026-12-26`) |
+| [`05_Design_system/`](05_Design_system/) | Bilingual (`bn-BD` / `en`) local HTML/CSS/JS specimen, `tokens.json`, `tokens.css`, `components.css`, and OFL 1.1 fonts | Approved visual baseline (reconciled with `--nv-orange-text: #C74022`) |
 | [`06_Proofs/`](06_Proofs/) | Print size proof (`Print_size_test_A4.pdf`), `Raster_size_study.pdf`, `Component_reference.pdf`, `Pixel_tests.csv`, and `1x_samples/` | Test & verification only |
 | [`07_Reference/`](07_Reference/) | `Asset_register.csv` (SHA-256 & byte audit), `Contrast.csv` (sRGB WCAG calculations), `Source_comparison.json` | Audit & reference |
 | [`08_Concepts/`](08_Concepts/) | AI-generated art-direction concept (`AI_Concept_Quotation_discussion.png`) | Internal AI concept only |
